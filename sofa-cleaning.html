@@ -52,13 +52,12 @@
             <nav>
                 <ul class="nav-links" id="navLinks">
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="house-cleaning.html">House Cleaning</a></li>
-                    <li><a href="bathroom-cleaning.html">Bathroom</a></li>
-                    <li><a href="kitchen-cleaning.html">Kitchen</a></li>
-                    <li><a href="sofa-cleaning.html" class="active">Sofa</a></li>
-                    <li><a href="carpet-cleaning.html">Carpet</a></li>
+                    <li><a href="services.html" class="active">Cleaning</a></li>
+                    <li><a href="commercial-cleaning.html">Commercial</a></li>
                     <li><a href="pest-control.html">Pest Control</a></li>
-                    <li><a href="office-cleaning.html">Office Cleaning</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="careers.html">Careers</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
@@ -131,53 +130,32 @@
 
     <!-- Contact Form Section -->
     <section class="contact-section">
-        <div class="contact-wrapper">
+        <div class="contact-wrapper small">
             <h2><i class="fas fa-envelope"></i> Get a Free Quote for Sofa Cleaning</h2>
-            <form id="sofacleaningForm" name="sofa-cleaning" netlify netlify-honeypot="hp-field" method="POST" action="/thank-you">
+            <p style="text-align:center; color: var(--mid-gray); font-size: 0.92rem; margin-bottom: 18px;">Takes 20 seconds. We call you back with a fixed price.</p>
+            <form class="compact-form" id="sofacleaningForm" name="sofa-cleaning" netlify netlify-honeypot="hp-field" method="POST" action="/thank-you">
                 <input type="hidden" name="form-name" value="sofa-cleaning">
                 <input type="hidden" name="hp-field" value="" style="display: none; position: absolute; left: -9999px;" aria-hidden="true" />
-                <input type="hidden" name="service" value="Sofa Cleaning">
+                <input type="hidden" name="service" value="sofa-cleaning">
                 <div class="form-group">
-                    <label for="name">Full Name <span style="color: var(--primary-red);">*</span></label>
-                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    <input type="text" name="name" required placeholder="Your name *">
                 </div>
                 <div class="form-group">
-                    <label for="email">Email Address <span style="color: var(--primary-red);">*</span></label>
-                    <input type="email" id="email" name="email" required placeholder="you@example.com">
+                    <input type="tel" name="phone" required placeholder="Phone number *">
                 </div>
                 <div class="form-group">
-                    <label for="phone">Phone Number <span style="color: var(--primary-red);">*</span></label>
-                    <input type="tel" id="phone" name="phone" required placeholder="7896414474">
-                </div>
-                <div class="form-group">
-                    <label for="city">City <span style="color: var(--primary-red);">*</span></label>
-                    <select id="city" name="city" required>
-                        <option value="">Select your city</option>
+                    <select name="city" required>
+                        <option value="">City *</option>
                         <option value="Bangalore">Bangalore</option>
                         <option value="Guwahati">Guwahati</option>
                     </select>
                 </div>
                 <div class="form-group">
-                    <label for="address">Service Address</label>
-                    <input type="text" id="address" name="address" placeholder="Your address">
+                    <input type="text" name="area" placeholder="Area / locality">
                 </div>
-                <div class="form-group">
-                    <label for="quantity">Number of Units</label>
-                    <select id="quantity" name="quantity">
-                        <option value="1">1</option>
-                        <option value="2">2</option>
-                        <option value="3">3</option>
-                        <option value="4">4</option>
-                        <option value="5+">5 or more</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="message">Additional Details</label>
-                    <textarea id="message" name="message" placeholder="Tell us about your requirements and preferred date..."></textarea>
-                </div>
-                <button type="submit" class="btn-submit">Send Request</button>
+                <button type="submit" class="btn-submit">Get Free Quote</button>
             </form>
-            <div id="formMessage" style="margin-top: 15px; text-align: center; font-weight: 600; display: none;"></div>
+            <div id="formMessage" style="margin-top: 10px; text-align: center; font-weight: 600; font-size: 0.9rem; display: none;"></div>
         </div>
     </section>
 
@@ -260,21 +238,34 @@
                 <p>Your trusted partner for clean, healthy spaces in Bangalore &amp; Guwahati.</p>
             </div>
             <div class="footer-div">
-                <h3>Services</h3>
-                <a href="house-cleaning.html">House Cleaning</a>
+                <h3>Cleaning</h3>
+                <a href="services.html">Home Deep Cleaning</a>
+                <a href="services.html">Vacant Flat Cleaning</a>
                 <a href="bathroom-cleaning.html">Bathroom Cleaning</a>
                 <a href="kitchen-cleaning.html">Kitchen Cleaning</a>
                 <a href="sofa-cleaning.html">Sofa Cleaning</a>
                 <a href="carpet-cleaning.html">Carpet Cleaning</a>
-                <a href="pest-control.html">Pest Control</a>
-                <a href="office-cleaning.html">Office Cleaning</a>
-                <a href="commercial-cleaning.html">Commercial Cleaning</a>
+                <a href="services.html">Balcony Cleaning</a>
+                <a href="services.html">Window Cleaning</a>
             </div>
             <div class="footer-div">
-                <h3>Contact</h3>
-                <p><i class="fas fa-phone"></i> 7896414474</p>
+                <h3>Commercial &amp; Pest</h3>
+                <a href="commercial-cleaning.html">Office Cleaning</a>
+                <a href="commercial-cleaning.html">Chair Cleaning</a>
+                <a href="commercial-cleaning.html">Project Completion</a>
+                <a href="pest-control.html">Cockroach Control</a>
+                <a href="pest-control.html">Bed Bugs Control</a>
+                <a href="pest-control.html">Mosquito Control</a>
+                <a href="pest-control.html">Termite Control</a>
+            </div>
+            <div class="footer-div">
+                <h3>Company</h3>
+                <a href="about.html">About Us</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html">Contact Us</a>
+                <p style="margin-top:14px;"><i class="fas fa-phone"></i> 7896414474</p>
                 <p><i class="fas fa-envelope"></i> info@necleaningservices.in</p>
-                <p><i class="fas fa-map-marker-alt"></i> Bangalore &amp; Guwahati, India</p>
             </div>
         </div>
         <div class="footer-bottom">
@@ -282,6 +273,6 @@
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>

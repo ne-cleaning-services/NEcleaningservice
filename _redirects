@@ -1,38 +1,44 @@
 # ==============================================================
-# NE Cleaning Services — Netlify redirects & clean URLs
-# https://docs.netlify.com/routing/redirects/
+# NE Cleaning Services — clean URLs & aliases
 # ==============================================================
 
-# --- Clean, extension-less URLs ---------------------------------
-# /house-cleaning  ->  /house-cleaning.html
-# /contact         ->  /contact.html
-# (Netlify "pretty URLs" does this automatically; these make it
-#  explicit and keep old bookmarks working either way.)
+# --- Core pages ------------------------------------------------
+/                 /index.html                200
+/home             /index.html                200
+/about            /about.html                200
+/about-us         /about.html                200
+/careers          /careers.html              200
+/jobs             /careers.html              200
+/gallery          /gallery.html              200
+/contact          /contact.html              200
+/thank-you        /thank-you.html            200
 
-/house-cleaning        /house-cleaning.html        200
-/pest-control          /pest-control.html          200
-/office-cleaning       /office-cleaning.html       200
-/commercial-cleaning   /commercial-cleaning.html   200
-/contact               /contact.html               200
-/thank-you             /thank-you.html             200
+# --- Cleaning division -----------------------------------------
+/services         /services.html             200
+/cleaning         /services.html             200
+/home-cleaning    /services.html             200
 
-# --- Clean URLs (new services) --------------------------------
-/bathroom-cleaning     /bathroom-cleaning.html     200
-/kitchen-cleaning      /kitchen-cleaning.html      200
-/sofa-cleaning         /sofa-cleaning.html         200
-/carpet-cleaning       /carpet-cleaning.html       200
+# --- Detailed service pages ------------------------------------
+/bathroom-cleaning    /bathroom-cleaning.html    200
+/kitchen-cleaning     /kitchen-cleaning.html     200
+/sofa-cleaning        /sofa-cleaning.html        200
+/carpet-cleaning      /carpet-cleaning.html      200
+/office-cleaning      /office-cleaning.html      200
 
-# --- Friendly aliases -------------------------------------------
-/home                  /index.html                200
-/services              /index.html                200
-/bathroom              /bathroom-cleaning.html    200
-/kitchen               /kitchen-cleaning.html     200
-/sofa                  /sofa-cleaning.html        200
-/carpet                /carpet-cleaning.html      200
-/pest                  /pest-control.html         200
-/office                /office-cleaning.html      200
-/commercial            /commercial-cleaning.html  200
+# --- Short aliases ---------------------------------------------
+/bathroom         /bathroom-cleaning.html    200
+/kitchen          /kitchen-cleaning.html     200
+/sofa             /sofa-cleaning.html        200
+/carpet           /carpet-cleaning.html      200
+/office           /office-cleaning.html      200
+/commercial       /commercial-cleaning.html  200
+/pest             /pest-control.html         200
 
-# --- Files that should never be publicly served -----------------
-/DEPLOYMENT_GUIDE.md   /                          404
-/netlify.toml          /                          404
+# --- Legacy redirects (old URLs -> new) ------------------------
+/house-cleaning       /services.html            301
+/commercial-cleaning.html   /commercial-cleaning.html   200
+
+# --- Never serve these -----------------------------------------
+/DEPLOYMENT_GUIDE.md  /                         404
+/netlify.toml         /                         404
+/_redirects           /                         404
