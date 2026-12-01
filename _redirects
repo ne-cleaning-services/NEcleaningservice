@@ -16,9 +16,19 @@
 /contact               /contact.html               200
 /thank-you             /thank-you.html             200
 
+# --- Clean URLs (new services) --------------------------------
+/bathroom-cleaning     /bathroom-cleaning.html     200
+/kitchen-cleaning      /kitchen-cleaning.html      200
+/sofa-cleaning         /sofa-cleaning.html         200
+/carpet-cleaning       /carpet-cleaning.html       200
+
 # --- Friendly aliases -------------------------------------------
 /home                  /index.html                200
 /services              /index.html                200
+/bathroom              /bathroom-cleaning.html    200
+/kitchen               /kitchen-cleaning.html     200
+/sofa                  /sofa-cleaning.html        200
+/carpet                /carpet-cleaning.html      200
 /pest                  /pest-control.html         200
 /office                /office-cleaning.html      200
 /commercial            /commercial-cleaning.html  200
