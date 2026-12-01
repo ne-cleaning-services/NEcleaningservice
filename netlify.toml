@@ -1,0 +1,41 @@
+[build]
+  publish = "."
+  command = ""
+
+# ------------------------------------------------------------------
+# Security headers
+# ------------------------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# ------------------------------------------------------------------
+# Cache static assets for performance
+# ------------------------------------------------------------------
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# ------------------------------------------------------------------
+# Netlify Forms
+# Forms are auto-detected at deploy time from the `netlify` attribute
+# on each <form> element in the HTML files.
+#
+# View submissions in the Netlify dashboard. To receive them by email,
+# add a Form Notification (Site configuration > Forms > Form
+# notifications) pointing to info@necleaningservices.in.
+# ------------------------------------------------------------------

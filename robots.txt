@@ -1,0 +1,9 @@
+# NE Cleaning Services — https://necleaningservices.in
+User-agent: *
+Allow: /
+
+# Don't index post-submission or error pages
+Disallow: /thank-you
+Disallow: /404
+
+Sitemap: https://necleaningservices.in/sitemap.xml

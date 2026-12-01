@@ -1,0 +1,28 @@
+# ==============================================================
+# NE Cleaning Services — Netlify redirects & clean URLs
+# https://docs.netlify.com/routing/redirects/
+# ==============================================================
+
+# --- Clean, extension-less URLs ---------------------------------
+# /house-cleaning  ->  /house-cleaning.html
+# /contact         ->  /contact.html
+# (Netlify "pretty URLs" does this automatically; these make it
+#  explicit and keep old bookmarks working either way.)
+
+/house-cleaning        /house-cleaning.html        200
+/pest-control          /pest-control.html          200
+/office-cleaning       /office-cleaning.html       200
+/commercial-cleaning   /commercial-cleaning.html   200
+/contact               /contact.html               200
+/thank-you             /thank-you.html             200
+
+# --- Friendly aliases -------------------------------------------
+/home                  /index.html                200
+/services              /index.html                200
+/pest                  /pest-control.html         200
+/office                /office-cleaning.html      200
+/commercial            /commercial-cleaning.html  200
+
+# --- Files that should never be publicly served -----------------
+/DEPLOYMENT_GUIDE.md   /                          404
+/netlify.toml          /                          404
