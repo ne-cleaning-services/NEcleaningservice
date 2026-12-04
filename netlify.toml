@@ -13,22 +13,41 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
 
 # ------------------------------------------------------------------
-# Cache static assets for performance
+# Cache policy
+#
+# HTML must never be cached hard — it is the entry point and carries
+# the ?v= version query on the CSS/JS links below. If HTML is cached,
+# a new deploy is invisible to returning visitors.
+#
+# CSS/JS are immutable per version: every release changes the ?v=
+# hash in the HTML, so the URL itself changes and the 30-day cache
+# is always correct. This is why the links use style.css?v=<hash>.
 # ------------------------------------------------------------------
+
 [[headers]]
-  for = "/images/*"
+  for = "/*.html"
   [headers.values]
-    Cache-Control = "public, max-age=2592000"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
   for = "/css/*"
   [headers.values]
-    Cache-Control = "public, max-age=604800"
+    Cache-Control = "public, max-age=2592000, immutable"
 
 [[headers]]
   for = "/js/*"
   [headers.values]
-    Cache-Control = "public, max-age=604800"
+    Cache-Control = "public, max-age=2592000, immutable"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
 
 # ------------------------------------------------------------------
 # Netlify Forms
